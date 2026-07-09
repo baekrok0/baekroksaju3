@@ -17,7 +17,10 @@
       "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" config user.name \"baekrok0\")",
       "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" add .)",
       "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" commit -m \"$(cat <<''EOF''\nUpdate settings configuration\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
-      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" push origin main)"
+      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" push origin main)",
+      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" config user.name \"baekroksaju-bot\")",
+      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" config user.email)",
+      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" config user.name)"
     ],
     "deny": [],
     "ask": []
