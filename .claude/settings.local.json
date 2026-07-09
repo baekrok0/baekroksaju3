@@ -7,7 +7,11 @@
       "Bash(git --version:*)",
       "Bash(git init:*)",
       "Bash(git add:*)",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "Bash(git remote add:*)",
+      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" config user.email \"baekroksaju@gmail.com\")",
+      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" config user.name \"baekroksaju\")",
+      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" remote -v)"
     ],
     "deny": [],
     "ask": []
