@@ -11,7 +11,12 @@
       "Bash(git remote add:*)",
       "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" config user.email \"baekroksaju@gmail.com\")",
       "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" config user.name \"baekroksaju\")",
-      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" remote -v)"
+      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" remote -v)",
+      "Bash(git push:*)",
+      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" config user.email \"baekrok0@gmail.com\")",
+      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" config user.name \"baekrok0\")",
+      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" add .)",
+      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" commit -m \"$(cat <<''EOF''\nUpdate settings configuration\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")"
     ],
     "deny": [],
     "ask": []
