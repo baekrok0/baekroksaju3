@@ -21,7 +21,10 @@
       "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" config user.name \"baekroksaju-bot\")",
       "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" config user.email)",
       "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" config user.name)",
-      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" remote set-url:*)"
+      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" remote set-url:*)",
+      "Bash(git -C \"/Users/janghyeong-geun/Downloads/saju-franchise 2\" log --oneline -5)",
+      "Bash(curl:*)",
+      "Bash(https://api.github.com/user/repos )"
     ],
     "deny": [],
     "ask": []
